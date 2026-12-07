@@ -72,7 +72,7 @@ This replaces the previous definitive "without Arc deployment" wording: assessme
 
 ## Import or deploy
 
-- To update an existing workbook, open **Edit > Advanced Editor**, replace the Gallery Template JSON with [ArcDepolyment.json](./ArcDepolyment.json), and select **Apply**, then **Save**.
+- To update an existing workbook, open **Edit > Advanced Editor**, replace the Gallery Template JSON with [arcdeployment.json](./arcdeployment.json), and select **Apply**, then **Save**.
 - To deploy a new workbook, use [armTemplate.json](./armTemplate.json). Its embedded workbook content matches the standalone JSON. The legacy folder and JSON filename are retained for existing links.
 - The deployment `location` parameter defaults to the resource group's Azure region and can be overridden if needed.
 - The template's default saved name is **Azure Arc Connected Servers - Multicloud and Hybrid Inventory**. Existing saved workbooks can be renamed separately when saving.
